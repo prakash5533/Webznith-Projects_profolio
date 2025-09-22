@@ -1,0 +1,171 @@
+body{
+    background-image: url('https://img.freepik.com/free-vector/luxury-blue-golden-background_23-2149329427.jpg?semt=ais_hybrid&w=740');
+    background-repeat: no-repeat;
+    background-size: cover
+}
+
+
+
+
+nav{
+
+background-color: black;
+width: 5000px;
+color: white;
+padding: 20px;
+
+position: fixed;
+
+
+
+}
+*{
+margin: 0%;
+padding: 0%;
+
+}
+ul,li,h1{
+    display: inline;
+}
+li{
+margin-left: 200px;
+}
+li{
+
+color: grey;
+cursor: pointer;
+
+}
+li:hover{
+     
+    color: white;
+}
+.search {
+
+    text-align: center;
+    
+
+    
+   
+
+}
+
+.search input{
+    display: flex;
+    position: relative;
+    bottom: 100px;
+    
+}
+
+button{
+    border-radius: 10px;
+    font-size: 20px;
+    position: relative;
+    left: 100vh;
+    top: 8vh;
+    width: 90px;
+    height: 30px;
+    border-color: white;
+  
+}
+
+button:hover{
+    background-color:aquamarine;
+}
+
+
+.searchP:hover{
+
+    color: black
+}
+
+.searchbar{
+    position: relative;
+    left: 600px;
+    top: 50px;
+    
+   
+}
+
+
+
+input{
+
+width: 40%;
+height: 40px;
+margin-bottom: 100px;
+padding-left: 40px;
+margin-top: 50px;
+text-align: center;
+border-radius: 10px;
+padding-left: 30px;
+
+
+
+}
+
+.box1{
+
+border: solid white 3px;
+width: 300px;
+background-color: blue;
+color: black;
+padding-right: 20px;
+margin-left: 40px;
+display: inline-block;
+margin-right: 75px;
+text-align: center;
+margin-top: 120px;
+
+}
+
+p:hover{
+color: white;
+
+}
+h2:hover{
+color: white
+;
+
+}
+
+p,h2{
+    padding: 5px;
+}
+img{
+padding: 10px;
+
+}
+
+.produts{
+
+display: inline-block;
+
+
+}
+.aboutus{
+color: white;
+cursor: pointer;
+
+}
+
+.e:hover{
+    color:rgb(32, 247, 247); 
+}
+
+.contact{
+
+
+color: white;
+background-color: black;
+cursor: pointer;
+p{
+    color: gray;
+    padding-left: 20px;
+
+}
+
+}
+.o:hover{
+    color: rgb(32, 247, 247);
+}
